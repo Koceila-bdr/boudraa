@@ -33,14 +33,74 @@ document.addEventListener('DOMContentLoaded', () => {
     navbar.classList.remove('mobile-open'); toggle.classList.remove('active');
   }));
 
+  /* ---------- Langue FR / EN ---------- */
+  const META = {
+    fr: {
+      title: 'Koceila Boudraa — Chef de Projet AI & Data · Alternance',
+      desc: "Portfolio de Koceila Boudraa, étudiant en Mastère IA & Big Data (ESGI). Je conçois des agents IA en production : n8n, Python/SQL, LLM, RAG, Docker, Azure. Recherche alternance Chef de Projet AI & Data.",
+      ogDesc: 'Agents IA en production, pipelines Data, aide à la décision. Alternance 3 semaines entreprise / 1 semaine école.',
+      words: ['Chef de Projet AI & Data', 'Concepteur d’agents IA', 'Data & AI Engineer', 'Optimisation & aide à la décision']
+    },
+    en: {
+      title: 'Koceila Boudraa — Data & AI Project Manager · Work-study',
+      desc: "Portfolio of Koceila Boudraa, MSc student in AI & Big Data (ESGI). I design AI agents in production: n8n, Python/SQL, LLMs, RAG, Docker, Azure. Looking for a work-study contract as Data & AI Project Manager.",
+      ogDesc: 'AI agents in production, data pipelines, decision support. Work-study: 3 weeks company / 1 week school.',
+      words: ['Data & AI Project Manager', 'AI Agent Designer', 'Data & AI Engineer', 'Optimization & decision support']
+    }
+  };
+  let lang = 'fr';
+  const fmtNum = (v, dec) => v.toFixed(dec).replace('.', lang === 'fr' ? ',' : '.');
+  const typed = $('#typed');
+  let typeToken = 0;
+
+  const startTyping = () => {
+    if (!typed) return;
+    const words = META[lang].words, token = ++typeToken;
+    typed.textContent = words[0];
+    if (reduce) return;
+    let w = 0, c = words[0].length, del = true;
+    const tick = () => {
+      if (token !== typeToken) return;
+      if (del) { c--; if (c <= 0) { del = false; w = (w + 1) % words.length; } }
+      else { c++; if (c >= words[w].length) { del = true; typed.textContent = words[w]; return setTimeout(tick, 2200); } }
+      typed.textContent = words[w].slice(0, Math.max(c, 0)) || ' ';
+      setTimeout(tick, del ? 35 : 70);
+    };
+    setTimeout(tick, 2400);
+  };
+
+  const setLang = (l, persist = true) => {
+    lang = (l === 'en') ? 'en' : 'fr';
+    const dict = (window.I18N || {}), fr = dict.fr || {}, en = dict.en || {};
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.dataset.i18n;
+      const v = lang === 'en' ? (en[k] ?? fr[k]) : fr[k];
+      if (v !== undefined) el.innerHTML = v;
+    });
+    document.documentElement.lang = lang;
+    document.title = META[lang].title;
+    const set = (id, v) => { const e = document.getElementById(id); if (e) e.setAttribute('content', v); };
+    set('metaDesc', META[lang].desc); set('ogTitle', META[lang].title); set('ogDesc', META[lang].ogDesc);
+    document.querySelectorAll('.lang-switch button').forEach(b => {
+      const on = b.dataset.lang === lang;
+      b.classList.toggle('active', on); b.setAttribute('aria-pressed', on);
+    });
+    document.querySelectorAll('[data-count]').forEach(el => {
+      el.textContent = fmtNum(parseFloat(el.dataset.count), +el.dataset.dec || 0);
+    });
+    if (persist) { try { localStorage.setItem('lang', lang); } catch (e) {} }
+    startTyping();
+  };
+  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
   /* ---------- Reveal + compteurs ---------- */
   const countUp = (el) => {
     const target = parseFloat(el.dataset.count), dec = +el.dataset.dec || 0;
-    if (reduce) { el.textContent = target.toFixed(dec).replace('.', ','); return; }
+    if (reduce) { el.textContent = fmtNum(target, dec); return; }
     const t0 = performance.now(), dur = 1400;
     const step = (t) => {
       const p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = (target * e).toFixed(dec).replace('.', ',');
+      el.textContent = fmtNum(target * e, dec);
       if (p < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
@@ -61,22 +121,15 @@ document.addEventListener('DOMContentLoaded', () => {
   }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('section[id]').forEach(s => navIO.observe(s));
 
-  /* ---------- Machine à écrire ---------- */
-  const typed = $('#typed');
-  if (typed && !reduce) {
-    let words; try { words = JSON.parse(typed.dataset.words); } catch { words = null; }
-    if (words) {
-      let w = 0, c = words[0].length, del = true;
-      const tick = () => {
-        const word = words[w];
-        if (del) { c--; if (c <= 0) { del = false; w = (w + 1) % words.length; } }
-        else { c++; if (c >= words[w].length) { del = true; typed.textContent = words[w]; return setTimeout(tick, 2200); } }
-        typed.textContent = words[w].slice(0, Math.max(c, 0)) || ' ';
-        setTimeout(tick, del ? 35 : 70);
-      };
-      setTimeout(tick, 2400);
-    }
-  }
+  /* ---------- Langue initiale : choix mémorisé > ?lang= > langue du navigateur ---------- */
+  (() => {
+    let l = null;
+    try { l = localStorage.getItem('lang'); } catch (e) {}
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'fr' || q === 'en') l = q;
+    if (l !== 'fr' && l !== 'en') l = (navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en';
+    setLang(l, false);
+  })();
 
   /* ---------- Avatar : détection automatique du fichier ---------- */
   const stage = $('#avatarStage'), fallback = $('#avatarFallback');

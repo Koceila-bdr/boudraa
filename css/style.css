@@ -241,3 +241,9 @@ main, .footer { position: relative; z-index: 1; }
   .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- Sélecteur de langue ---------- */
+.lang-switch { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); backdrop-filter: blur(10px); }
+.lang-switch button { border: 0; background: transparent; color: var(--muted); font: 600 .78rem var(--font-mono); letter-spacing: .06em; padding: 7px 12px; border-radius: 999px; cursor: pointer; transition: color .2s, background .2s; }
+.lang-switch button:hover { color: var(--ink); }
+.lang-switch button.active { background: var(--grad); color: #04101f; }

@@ -1,332 +1,310 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Koceila Boudraa — Chef de Projet AI & Data · Alternance</title>
-  <meta name="description" content="Portfolio de Koceila Boudraa, étudiant en Mastère IA & Big Data (ESGI). Je conçois des agents IA en production : n8n, Python/SQL, LLM, RAG, Docker, Azure. Recherche alternance Chef de Projet AI & Data." />
-  <meta name="theme-color" content="#070912" />
-  <meta property="og:title" content="Koceila Boudraa — Chef de Projet AI & Data" />
-  <meta property="og:description" content="Agents IA en production, pipelines Data, aide à la décision. Alternance 3 semaines entreprise / 1 semaine école." />
-  <meta property="og:type" content="website" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Koceila Boudraa — Chef de Projet AI &amp; Data · Alternance</title>
+<meta content="Portfolio de Koceila Boudraa, étudiant en Mastère IA &amp; Big Data (ESGI). Je conçois des agents IA en production : n8n, Python/SQL, LLM, RAG, Docker, Azure. Recherche alternance Chef de Projet AI &amp; Data." name="description" id="metaDesc"/>
+<meta content="#070912" name="theme-color"/>
+<meta content="Koceila Boudraa — Chef de Projet AI &amp; Data" property="og:title" id="ogTitle"/>
+<meta content="Agents IA en production, pipelines Data, aide à la décision. Alternance 3 semaines entreprise / 1 semaine école." property="og:description" id="ogDesc"/>
+<meta content="website" property="og:type"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
 </head>
 <body>
-  <canvas id="bgCanvas" aria-hidden="true"></canvas>
-  <div class="scroll-progress" id="scrollProgress"></div>
-
-  <!-- ============ NAV ============ -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a href="#hero" class="logo">Koceila<span>.</span></a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#about">Profil</a>
-        <a href="#flagship">Projet phare</a>
-        <a href="#experience">Parcours</a>
-        <a href="#skills">Compétences</a>
-        <a href="#education">Formation</a>
-        <a href="#projects">Projets</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="nav-cta">
-        <a href="document/CV_Koceila_Boudraa_Chef_de_projets_Data_IA.pdf" download class="btn btn-outline btn-sm">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>CV
-        </a>
-        <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
-      </div>
-    </div>
-  </header>
-
-  <main>
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hero-role"><span class="dot"></span>Alternance · 3 sem. entreprise / 1 sem. école</div>
-        <h1>Koceila Boudraa<br><span class="accent-text" id="typed" data-words='["Chef de Projet AI & Data","Concepteur d’agents IA","Data & AI Engineer","Optimisation & aide à la décision"]'>Chef de Projet AI &amp; Data</span><span class="caret"></span></h1>
-        <p class="lead">Étudiant en <strong>Mastère IA &amp; Big Data à l'ESGI</strong>, je conçois des <strong>agents IA en production</strong> : orchestration n8n, pipelines Python/SQL, LLM, RAG et déploiement Docker/Azure, avec des garde-fous (validation humaine, RGPD, AI Act) et une évaluation mesurée.</p>
-
-        <div class="hero-actions">
-          <a href="#flagship" class="btn btn-primary">Voir mon projet phare
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          <a href="document/CV_Koceila_Boudraa_Chef_de_projets_Data_IA.pdf" download class="btn btn-outline">Télécharger mon CV
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a>
-        </div>
-
-        <ul class="hero-meta">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Paris, Île-de-France</li>
-          <li><a href="mailto:boudraakoceila9@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 7.89 5.26a2 2 0 0 0 2.22 0L21 8"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg>boudraakoceila9@gmail.com</a></li>
-          <li><a href="https://www.linkedin.com/in/koceila-boudraa-077a92332/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.54h.05c.53-1 1.82-2.04 3.75-2.04 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75Z"/></svg>LinkedIn</a></li>
-        </ul>
-      </div>
-
-      <!-- Scène avatar -->
-      <div class="hero-stage">
-        <div class="stage-glow"></div>
-        <div class="stage-ring ring-1"></div>
-        <div class="stage-ring ring-2"></div>
-        <div class="stage-card" id="avatarStage">
-          <!-- L'avatar est injecté ici par js/script.js (assets/avatar.glb | .webm | .mp4 | .png | .webp).
+<canvas aria-hidden="true" id="bgCanvas"></canvas>
+<div class="scroll-progress" id="scrollProgress"></div>
+<!-- ============ NAV ============ -->
+<header class="navbar" id="navbar">
+<div class="container nav-inner">
+<a class="logo" href="#hero"><span data-i18n="k001">Koceila</span><span>.</span></a>
+<nav class="nav-links" id="navLinks">
+<a data-i18n="k002" href="#about">Profil</a>
+<a data-i18n="k003" href="#flagship">Projet phare</a>
+<a data-i18n="k004" href="#experience">Parcours</a>
+<a data-i18n="k005" href="#skills">Compétences</a>
+<a data-i18n="k006" href="#education">Formation</a>
+<a data-i18n="k007" href="#projects">Projets</a>
+<a data-i18n="k008" href="#contact">Contact</a>
+</nav>
+<div class="nav-cta">
+        <div class="lang-switch" role="group" aria-label="Langue / Language"><button type="button" data-lang="fr" aria-pressed="true">FR</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+        
+<a class="btn btn-outline btn-sm" download="" href="document/CV_Koceila_Boudraa_Chef_de_projets_Data_IA.pdf">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg><span data-i18n="k009">CV</span></a>
+<button aria-expanded="false" aria-label="Ouvrir le menu" class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+<div class="container hero-grid">
+<div class="hero-content">
+<div class="hero-role"><span class="dot"></span><span data-i18n="k010">Alternance · 3 sem. entreprise / 1 sem. école</span></div>
+<h1><span data-i18n="k011">Koceila Boudraa</span><br/><span class="accent-text" data-words='["Chef de Projet AI &amp; Data","Concepteur d’agents IA","Data &amp; AI Engineer","Optimisation &amp; aide à la décision"]' id="typed">Chef de Projet AI &amp; Data</span><span class="caret"></span></h1>
+<p class="lead" data-i18n="k012">Étudiant en <strong>Mastère IA &amp; Big Data à l'ESGI</strong>, je conçois des <strong>agents IA en production</strong> : orchestration n8n, pipelines Python/SQL, LLM, RAG et déploiement Docker/Azure, avec des garde-fous (validation humaine, RGPD, AI Act) et une évaluation mesurée.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#flagship"><span data-i18n="k013">Voir mon projet phare</span><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+<a class="btn btn-outline" download="" href="document/CV_Koceila_Boudraa_Chef_de_projets_Data_IA.pdf"><span data-i18n="k014">Télécharger mon CV</span><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg></a>
+</div>
+<ul class="hero-meta">
+<li><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg><span data-i18n="k015">Paris, Île-de-France</span></li>
+<li><a href="mailto:boudraakoceila9@gmail.com"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m3 8 7.89 5.26a2 2 0 0 0 2.22 0L21 8"></path><rect height="14" rx="2" width="18" x="3" y="5"></rect></svg><span data-i18n="k016">boudraakoceila9@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/koceila-boudraa-077a92332/" rel="noopener" target="_blank"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.54h.05c.53-1 1.82-2.04 3.75-2.04 4 0 4.75 2.63 4.75 6.05V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75Z"></path></svg><span data-i18n="k017">LinkedIn</span></a></li>
+</ul>
+</div>
+<!-- Scène avatar -->
+<div class="hero-stage">
+<div class="stage-glow"></div>
+<div class="stage-ring ring-1"></div>
+<div class="stage-ring ring-2"></div>
+<div class="stage-card" id="avatarStage">
+<!-- L'avatar est injecté ici par js/script.js (assets/avatar.glb | .webm | .mp4 | .png | .webp).
                À défaut, la photo ci-dessous sert de repli. -->
-          <img id="avatarFallback" src="document/boudraa.koceila.JPG" alt="Koceila Boudraa" />
-        </div>
-        <span class="chip chip-1">n8n</span>
-        <span class="chip chip-2">Python</span>
-        <span class="chip chip-3">RAG</span>
-        <span class="chip chip-4">Docker</span>
-        <span class="chip chip-5">Azure</span>
-        <span class="chip chip-6">Power BI</span>
-        <div class="stage-badge"><span class="pulse"></span>Disponible pour une alternance</div>
-      </div>
-    </div>
-    <a href="#stats" class="scroll-hint" aria-label="Défiler"><span></span></a>
-  </section>
-
-  <!-- ============ CHIFFRES ============ -->
-  <section class="stats" id="stats">
-    <div class="container stats-grid">
-      <div class="stat reveal"><div class="stat-num"><span data-count="95.1" data-dec="1">95,1</span><small>%</small></div><div class="stat-label">de précision de l'agent IA<br>sur un jeu de test annoté</div></div>
-      <div class="stat reveal"><div class="stat-num"><span>~</span><span data-count="9">9</span><small>s</small></div><div class="stat-label">pour une réponse<br>WhatsApp automatique</div></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="6">6</span></div><div class="stat-label">services conteneurisés<br>déployés sur Azure</div></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="1">1</span><small>M</small></div><div class="stat-label">d'abonnés : audience<br>cofondée et pilotée</div></div>
-      <div class="stat reveal"><div class="stat-num"><span data-count="3">3</span></div><div class="stat-label">masters : IA &amp; Big Data,<br>cryptologie, maths-info</div></div>
-    </div>
-  </section>
-
-  <!-- ============ PROFIL ============ -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Profil</span><h2>De la rigueur mathématique<br>à l'IA <span class="accent-text">mise en production</span>.</h2></div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>Mon parcours combine <strong>mathématiques appliquées, optimisation et cryptologie</strong>. Je l'utilise aujourd'hui pour construire des systèmes d'IA fiables : chaque agent que je conçois est <strong>mesuré, tracé et encadré</strong>.</p>
-          <p>J'ai aussi une solide expérience en <strong>aide à la décision</strong> (recherche opérationnelle, Power BI) et en <strong>pédagogie</strong>, ce qui me permet de rendre l'IA concrète et accessible aux équipes métier.</p>
-          <p>Curieux et rigoureux, je fais une veille active sur l'IA générative et les agents.</p>
-        </div>
-        <div class="about-cards">
-          <div class="mini-card reveal"><div class="mini-ico">🧠</div><h3>Agents IA</h3><p>LLM, RAG, classification d'intentions, anti-hallucination, secours automatique sur modèle local.</p></div>
-          <div class="mini-card reveal"><div class="mini-ico">⚙️</div><h3>Data & Pipelines</h3><p>ETL Python/SQL, idempotence, déduplication par hash, PostgreSQL, traçabilité complète.</p></div>
-          <div class="mini-card reveal"><div class="mini-ico">🛡️</div><h3>Garde-fous</h3><p>Validation humaine, RGPD (purge à 90 jours), AI Act, évaluation sur jeu annoté.</p></div>
-          <div class="mini-card reveal"><div class="mini-ico">📊</div><h3>Décision</h3><p>Optimisation multiobjectif, front de Pareto, tableaux de bord Power BI.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PROJET PHARE ============ -->
-  <section class="section section-alt" id="flagship">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Projet phare · depuis juil. 2026</span><h2>Agent IA multicanal :<br><span class="accent-text">messages clients → prospects qualifiés</span>.</h2>
-        <p class="section-sub">Un système complet en production : collecte WhatsApp et Gmail, agent IA, validation humaine, supervision et reporting.</p></div>
-
-      <!-- Architecture animée -->
-      <div class="arch reveal" aria-label="Architecture du système">
-        <div class="arch-col">
-          <div class="arch-title">Collecte</div>
-          <div class="node n-wa"><b>WhatsApp</b><span>Cloud API · webhooks signés</span></div>
-          <div class="node n-gm"><b>Gmail</b><span>Gmail API · webhooks signés</span></div>
-        </div>
-        <div class="arch-flow"><i></i><i></i><i></i></div>
-        <div class="arch-col">
-          <div class="arch-title">Orchestration & ETL</div>
-          <div class="node n-n8n"><b>n8n</b><span>5 workflows : réception, IA, envoi, maintenance</span></div>
-          <div class="node n-py"><b>API Python</b><span>nettoyage · idempotence · hash dédup</span></div>
-          <div class="node n-pg"><b>PostgreSQL</b><span>stockage &amp; traçabilité</span></div>
-        </div>
-        <div class="arch-flow"><i></i><i></i><i></i></div>
-        <div class="arch-col">
-          <div class="arch-title">Agent IA</div>
-          <div class="node n-llm"><b>GPT-6 Luna</b><span>intentions · besoins · quantités · budgets</span></div>
-          <div class="node n-loc"><b>Qwen3 8B (Ollama)</b><span>secours automatique en local</span></div>
-          <div class="node n-rag"><b>RAG</b><span>catalogue · anti-hallucination</span></div>
-        </div>
-        <div class="arch-flow"><i></i><i></i><i></i></div>
-        <div class="arch-col">
-          <div class="arch-title">Sortie & pilotage</div>
-          <div class="node n-hum"><b>Validation humaine</b><span>obligatoire avant tout e-mail</span></div>
-          <div class="node n-bi"><b>Power BI</b><span>volumes · délais · taux d'erreur</span></div>
-          <div class="node n-ck"><b>Cockpit</b><span>supervision</span></div>
-        </div>
-      </div>
-      <p class="arch-foot reveal">Déploiement : <b>Docker Compose</b> (n8n, API Python, PostgreSQL, Ollama, Caddy, Cockpit) sur <b>VM Azure</b> · HTTPS · administration par tunnel SSH · coûts maîtrisés.</p>
-
-      <div class="flag-grid">
-        <div class="card reveal">
-          <h3>Évaluation mesurée</h3>
-          <p class="card-sub">Précision sur un jeu de test annoté</p>
-          <div class="bars">
-            <div class="bar-row"><span>GPT-6 Luna</span><div class="bar"><i style="--w:95.1%"></i></div><b>95,1 %</b></div>
-            <div class="bar-row"><span>Qwen3 8B local</span><div class="bar alt"><i style="--w:91.8%"></i></div><b>91,8 %</b></div>
-          </div>
-        </div>
-        <div class="card reveal">
-          <h3>Garde-fous</h3>
-          <ul class="ticks">
-            <li>Sortie JSON contrôlée</li>
-            <li>Anti-hallucination &amp; RAG sur le catalogue</li>
-            <li>Validation humaine avant e-mail</li>
-            <li>RGPD : purge à 90 jours</li>
-            <li>Conformité AI Act</li>
-          </ul>
-        </div>
-        <div class="card reveal">
-          <h3>Stack</h3>
-          <div class="tags"><span>n8n</span><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>API REST</span><span>WhatsApp Cloud API</span><span>Gmail API</span><span>OpenAI API</span><span>Ollama</span><span>RAG</span><span>Docker</span><span>Azure</span><span>Power BI</span><span>Git</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PARCOURS ============ -->
-  <section class="section" id="experience">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Parcours</span><h2>Expériences &amp; <span class="accent-text">projets</span>.</h2></div>
-      <div class="timeline">
-
-        <article class="t-item reveal">
-          <div class="t-date">Depuis juil. 2026</div>
-          <div class="t-body">
-            <h3>Data &amp; AI Engineer — Agent IA multicanal</h3>
-            <div class="t-org">Projet personnel · Paris, Île-de-France</div>
-            <ul>
-              <li><b>Architecture &amp; déploiement :</b> 6 services conteneurisés avec Docker Compose, VM Azure, HTTPS, accès par tunnel SSH.</li>
-              <li><b>Collecte multicanale :</b> WhatsApp Cloud API et Gmail API par webhooks signés ; 5 workflows n8n.</li>
-              <li><b>Pipeline ETL :</b> nettoyage, normalisation, idempotence et déduplication par hash ; traçabilité dans PostgreSQL.</li>
-              <li><b>Agent IA &amp; garde-fous :</b> GPT-6 Luna avec secours Qwen3 8B, RAG, réponses WhatsApp en ~9 s, validation humaine, RGPD, AI Act.</li>
-              <li><b>Évaluation :</b> 95,1 % de précision (91,8 % pour le modèle local) ; cockpit et tableau de bord Power BI.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="t-item reveal">
-          <div class="t-date">Depuis sept. 2026</div>
-          <div class="t-body">
-            <h3>Enseignant de Mathématiques &amp; d'Anglais</h3>
-            <div class="t-org">Tamara · École de soutien scolaire</div>
-            <ul><li><b>Pédagogie :</b> préparation de collégiens au Brevet, explication des notions, adaptation aux besoins, suivi de la progression.</li></ul>
-          </div>
-        </article>
-
-        <article class="t-item reveal">
-          <div class="t-date">Fév. – sept. 2025</div>
-          <div class="t-body">
-            <h3>Dev Full Stack &amp; Data — Gestion des contrats et bons de commande</h3>
-            <div class="t-org">Projet personnel · Alger, Algérie</div>
-            <ul>
-              <li>Application <b>C# / .NET MVC</b> pour digitaliser la gestion des contrats et automatiser la génération des bons de commande.</li>
-              <li>Base <b>SQL Server</b> relationnelle (clients, contrats, commandes, historique), intégrité référentielle et traçabilité des actions.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="t-item reveal">
-          <div class="t-date">Jan. – juil. 2024</div>
-          <div class="t-body">
-            <h3>Data analyst &amp; Optimisation multicritère — Oil &amp; Gas</h3>
-            <div class="t-org">SONATRACH · Stage de fin d'études · Alger, Algérie</div>
-            <ul>
-              <li><b>Optimisation :</b> algorithmes gloutons et recherche tabou en Python pour sélectionner des projets d'investissement E&amp;P sous contraintes (NP-difficile).</li>
-              <li><b>Data preparation :</b> extraction SQL, nettoyage et structuration avec Pandas (CAPEX, OPEX, revenus, risques).</li>
-              <li><b>Modélisation :</b> optimisation multiobjectif, compromis risque/rentabilité, front de Pareto.</li>
-              <li><b>Aide à la décision :</b> application Python et tableaux de bord Power BI pour comparer les scénarios.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="t-item reveal">
-          <div class="t-date">Juil. 2022 – juil. 2024</div>
-          <div class="t-body">
-            <h3>Digital Manager &amp; créateur de contenu — Mangas, animes et pop culture</h3>
-            <div class="t-org">Projet cofondé avec ma sœur · 1 million d'abonnés · Paris</div>
-            <ul><li><b>Croissance &amp; business dev :</b> suivi quotidien de l'engagement et du CTR, analyse démographique de l'audience, optimisation des formats et horaires, contrats de sponsoring et collaborations.</li></ul>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ COMPETENCES ============ -->
-  <section class="section section-alt" id="skills">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Compétences</span><h2>Ma boîte à outils <span class="accent-text">Data &amp; IA</span>.</h2></div>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <h3>Data Engineering &amp; Architecture</h3>
-          <div class="tags big"><span>Python</span><span>PostgreSQL</span><span>MySQL</span><span>NoSQL</span><span>RAG</span><span>Java</span><span>TypeScript</span><span>dbt</span><span>n8n</span><span>Power BI</span></div>
-        </div>
-        <div class="skill-card reveal">
-          <h3>DevOps &amp; IA</h3>
-          <div class="tags big"><span>Docker</span><span>Kubernetes</span><span>Git / GitHub</span><span>OpenAI API</span><span>Ollama</span><span>LLM</span><span>PyTorch</span><span>Scikit-Learn</span><span>NumPy</span><span>Pandas</span><span>CI/CD</span><span>Clean code</span></div>
-        </div>
-        <div class="skill-card reveal">
-          <h3>Veille technologique</h3>
-          <p class="skill-p"><b>Python :</b> PySpark, Pydantic.</p>
-          <p class="skill-p"><b>IA générative :</b> lecture de <i>Generative AI with LangChain</i> (B. Auffarth &amp; L. Kuligin).</p>
-        </div>
-        <div class="skill-card reveal">
-          <h3>Langues</h3>
-          <ul class="langs">
-            <li><span>Anglais</span><b>Bilingue · C2</b></li>
-            <li><span>Français</span><b>Courant</b></li>
-            <li><span>Arabe</span><b>Courant</b></li>
-            <li><span>Kabyle</span><b>Courant</b></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FORMATION ============ -->
-  <section class="section" id="education">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Formation</span><h2>Un socle <span class="accent-text">quantitatif</span> solide.</h2></div>
-      <div class="edu-grid">
-        <div class="edu-card reveal"><div class="edu-year">2026 – 2028</div><h3>Mastère Intelligence Artificielle &amp; Big Data</h3><div class="t-org">ESGI · Paris</div><p>Pipelines Big Data industrialisés, architectures distribuées, Cloud Data Warehousing &amp; Lakehouse (Snowflake, Databricks), MLOps avancé (MLflow), streaming temps réel, CI/CD pour la data, gouvernance &amp; sécurité.</p></div>
-        <div class="edu-card reveal"><div class="edu-year">2025 – 2026</div><h3>Master Algèbre appliquée &amp; cryptologie</h3><div class="t-org">Université Paris-Saclay · Paris</div><p>Sécurité des données, intégrité et résistance aux attaques, algèbre et cryptographie avancées, hachage ; Python, C, C++, Rust.</p></div>
-        <div class="edu-card reveal"><div class="edu-year">2022 – 2024</div><h3>Master 2 Mathématiques &amp; informatique</h3><div class="t-org">Université USTHB · Alger</div><p>Bases de données, API REST, ETL, BI, datamarts, Data Science &amp; Machine Learning, NP-difficulté ; Python, C#, JavaScript, TypeScript, R. Mention très bien.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PROJETS ============ -->
-  <section class="section section-alt" id="projects">
-    <div class="container">
-      <div class="section-head reveal"><span class="eyebrow">Autres projets</span><h2>Académiques &amp; <span class="accent-text">personnels</span>.</h2></div>
-      <div class="proj-grid">
-        <article class="proj reveal"><span class="proj-k">Personnel</span><h3>Digitalisation des contrats</h3><p>Application C# / .NET MVC et base SQL Server pour automatiser les bons de commande.</p><div class="tags"><span>C#</span><span>.NET MVC</span><span>SQL Server</span></div></article>
-        <article class="proj reveal"><span class="proj-k">Académique</span><h3>Optimisation industrielle et logistique</h3><p>Planification PDP, JIT, MRP et OPT pour optimiser l'efficacité de la production.</p><div class="tags"><span>Recherche opérationnelle</span><span>Modélisation</span></div></article>
-        <article class="proj reveal"><span class="proj-k">Cryptographie</span><h3>Analyse de vulnérabilité (DFA)</h3><p>Extraction de clé cryptographique par attaque DFA et contre-mesures logicielles garantissant l'intégrité.</p><div class="tags"><span>Cryptologie</span><span>Sécurité</span></div></article>
-        <article class="proj reveal"><span class="proj-k">Formation</span><h3>Automatisation de processus</h3><p>Workflows n8n et intégration d'API pour connecter des applications métier.</p><div class="tags"><span>n8n</span><span>API REST</span></div></article>
-        <article class="proj reveal"><span class="proj-k">Web</span><h3>Sites e-commerce</h3><p>Interface, catalogue produits et configuration du tunnel de paiement.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
-        <article class="proj reveal"><span class="proj-k">Associatif</span><h3>Club RO · USTHB</h3><p>Engagement associatif : club de recherche opérationnelle, collectes de dons et activités étudiantes.</p><div class="tags"><span>Leadership</span><span>Communauté</span></div></article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section contact" id="contact">
-    <div class="container">
-      <div class="contact-box reveal">
-        <span class="eyebrow">Contact</span>
-        <h2>Construisons votre prochain <span class="accent-text">agent IA</span>.</h2>
-        <p>Je recherche une alternance <b>Chef de Projet AI &amp; Data</b> au rythme <b>3 semaines entreprise / 1 semaine école</b>. Parlons-en.</p>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:boudraakoceila9@gmail.com">boudraakoceila9@gmail.com</a>
-          <a class="btn btn-outline" href="tel:+33759035200">+33 7 59 03 52 00</a>
-          <a class="btn btn-outline" href="https://www.linkedin.com/in/koceila-boudraa-077a92332/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </section>
-  </main>
-
-  <footer class="footer"><div class="container">© <span id="year">2026</span> Koceila Boudraa · Paris, Île-de-France</div></footer>
-  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
-
+<img alt="Koceila Boudraa" id="avatarFallback" src="document/boudraa.koceila.JPG"/>
+</div>
+<span class="chip chip-1" data-i18n="k018">n8n</span>
+<span class="chip chip-2" data-i18n="k019">Python</span>
+<span class="chip chip-3" data-i18n="k020">RAG</span>
+<span class="chip chip-4" data-i18n="k021">Docker</span>
+<span class="chip chip-5" data-i18n="k022">Azure</span>
+<span class="chip chip-6" data-i18n="k023">Power BI</span>
+<div class="stage-badge"><span class="pulse"></span><span data-i18n="k024">Disponible pour une alternance</span></div>
+</div>
+</div>
+<a aria-label="Défiler" class="scroll-hint" href="#stats"><span></span></a>
+</section>
+<!-- ============ CHIFFRES ============ -->
+<section class="stats" id="stats">
+<div class="container stats-grid">
+<div class="stat reveal"><div class="stat-num"><span data-count="95.1" data-dec="1">95,1</span><small>%</small></div><div class="stat-label" data-i18n="k025">de précision de l'agent IA<br/>sur un jeu de test annoté</div></div>
+<div class="stat reveal"><div class="stat-num"><span>~</span><span data-count="9">9</span><small data-i18n="k026">s</small></div><div class="stat-label" data-i18n="k027">pour une réponse<br/>WhatsApp automatique</div></div>
+<div class="stat reveal"><div class="stat-num"><span data-count="6">6</span></div><div class="stat-label" data-i18n="k028">services conteneurisés<br/>déployés sur Azure</div></div>
+<div class="stat reveal"><div class="stat-num"><span data-count="1">1</span><small data-i18n="k029">M</small></div><div class="stat-label" data-i18n="k030">d'abonnés : audience<br/>cofondée et pilotée</div></div>
+<div class="stat reveal"><div class="stat-num"><span data-count="3">3</span></div><div class="stat-label" data-i18n="k031">masters : IA &amp; Big Data,<br/>cryptologie, maths-info</div></div>
+</div>
+</section>
+<!-- ============ PROFIL ============ -->
+<section class="section" id="about">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k032">Profil</span><h2 data-i18n="k033">De la rigueur mathématique<br/>à l'IA <span class="accent-text">mise en production</span>.</h2></div>
+<div class="about-grid">
+<div class="about-text reveal">
+<p data-i18n="k034">Mon parcours combine <strong>mathématiques appliquées, optimisation et cryptologie</strong>. Je l'utilise aujourd'hui pour construire des systèmes d'IA fiables : chaque agent que je conçois est <strong>mesuré, tracé et encadré</strong>.</p>
+<p data-i18n="k035">J'ai aussi une solide expérience en <strong>aide à la décision</strong> (recherche opérationnelle, Power BI) et en <strong>pédagogie</strong>, ce qui me permet de rendre l'IA concrète et accessible aux équipes métier.</p>
+<p data-i18n="k036">Curieux et rigoureux, je fais une veille active sur l'IA générative et les agents.</p>
+</div>
+<div class="about-cards">
+<div class="mini-card reveal"><div class="mini-ico">🧠</div><h3 data-i18n="k037">Agents IA</h3><p data-i18n="k038">LLM, RAG, classification d'intentions, anti-hallucination, secours automatique sur modèle local.</p></div>
+<div class="mini-card reveal"><div class="mini-ico">⚙️</div><h3 data-i18n="k039">Data &amp; Pipelines</h3><p data-i18n="k040">ETL Python/SQL, idempotence, déduplication par hash, PostgreSQL, traçabilité complète.</p></div>
+<div class="mini-card reveal"><div class="mini-ico">🛡️</div><h3 data-i18n="k041">Garde-fous</h3><p data-i18n="k042">Validation humaine, RGPD (purge à 90 jours), AI Act, évaluation sur jeu annoté.</p></div>
+<div class="mini-card reveal"><div class="mini-ico">📊</div><h3 data-i18n="k043">Décision</h3><p data-i18n="k044">Optimisation multiobjectif, front de Pareto, tableaux de bord Power BI.</p></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ PROJET PHARE ============ -->
+<section class="section section-alt" id="flagship">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k045">Projet phare · depuis juil. 2026</span><h2 data-i18n="k046">Agent IA multicanal :<br/><span class="accent-text">messages clients → prospects qualifiés</span>.</h2>
+<p class="section-sub" data-i18n="k047">Un système complet en production : collecte WhatsApp et Gmail, agent IA, validation humaine, supervision et reporting.</p></div>
+<!-- Architecture animée -->
+<div aria-label="Architecture du système" class="arch reveal">
+<div class="arch-col">
+<div class="arch-title" data-i18n="k048">Collecte</div>
+<div class="node n-wa"><b data-i18n="k049">WhatsApp</b><span data-i18n="k050">Cloud API · webhooks signés</span></div>
+<div class="node n-gm"><b data-i18n="k051">Gmail</b><span data-i18n="k052">Gmail API · webhooks signés</span></div>
+</div>
+<div class="arch-flow"><i></i><i></i><i></i></div>
+<div class="arch-col">
+<div class="arch-title" data-i18n="k053">Orchestration &amp; ETL</div>
+<div class="node n-n8n"><b data-i18n="k054">n8n</b><span data-i18n="k055">5 workflows : réception, IA, envoi, maintenance</span></div>
+<div class="node n-py"><b data-i18n="k056">API Python</b><span data-i18n="k057">nettoyage · idempotence · hash dédup</span></div>
+<div class="node n-pg"><b data-i18n="k058">PostgreSQL</b><span data-i18n="k059">stockage &amp; traçabilité</span></div>
+</div>
+<div class="arch-flow"><i></i><i></i><i></i></div>
+<div class="arch-col">
+<div class="arch-title" data-i18n="k060">Agent IA</div>
+<div class="node n-llm"><b data-i18n="k061">GPT-6 Luna</b><span data-i18n="k062">intentions · besoins · quantités · budgets</span></div>
+<div class="node n-loc"><b data-i18n="k063">Qwen3 8B (Ollama)</b><span data-i18n="k064">secours automatique en local</span></div>
+<div class="node n-rag"><b data-i18n="k065">RAG</b><span data-i18n="k066">catalogue · anti-hallucination</span></div>
+</div>
+<div class="arch-flow"><i></i><i></i><i></i></div>
+<div class="arch-col">
+<div class="arch-title" data-i18n="k067">Sortie &amp; pilotage</div>
+<div class="node n-hum"><b data-i18n="k068">Validation humaine</b><span data-i18n="k069">obligatoire avant tout e-mail</span></div>
+<div class="node n-bi"><b data-i18n="k070">Power BI</b><span data-i18n="k071">volumes · délais · taux d'erreur</span></div>
+<div class="node n-ck"><b data-i18n="k072">Cockpit</b><span data-i18n="k073">supervision</span></div>
+</div>
+</div>
+<p class="arch-foot reveal" data-i18n="k074">Déploiement : <b>Docker Compose</b> (n8n, API Python, PostgreSQL, Ollama, Caddy, Cockpit) sur <b>VM Azure</b> · HTTPS · administration par tunnel SSH · coûts maîtrisés.</p>
+<div class="flag-grid">
+<div class="card reveal">
+<h3 data-i18n="k075">Évaluation mesurée</h3>
+<p class="card-sub" data-i18n="k076">Précision sur un jeu de test annoté</p>
+<div class="bars">
+<div class="bar-row"><span data-i18n="k077">GPT-6 Luna</span><div class="bar"><i style="--w:95.1%"></i></div><b>95,1 %</b></div>
+<div class="bar-row"><span data-i18n="k078">Qwen3 8B local</span><div class="bar alt"><i style="--w:91.8%"></i></div><b>91,8 %</b></div>
+</div>
+</div>
+<div class="card reveal">
+<h3 data-i18n="k079">Garde-fous</h3>
+<ul class="ticks">
+<li data-i18n="k080">Sortie JSON contrôlée</li>
+<li data-i18n="k081">Anti-hallucination &amp; RAG sur le catalogue</li>
+<li data-i18n="k082">Validation humaine avant e-mail</li>
+<li data-i18n="k083">RGPD : purge à 90 jours</li>
+<li data-i18n="k084">Conformité AI Act</li>
+</ul>
+</div>
+<div class="card reveal">
+<h3 data-i18n="k085">Stack</h3>
+<div class="tags"><span data-i18n="k086">n8n</span><span data-i18n="k087">Python</span><span data-i18n="k088">SQL</span><span data-i18n="k089">PostgreSQL</span><span data-i18n="k090">API REST</span><span data-i18n="k091">WhatsApp Cloud API</span><span data-i18n="k092">Gmail API</span><span data-i18n="k093">OpenAI API</span><span data-i18n="k094">Ollama</span><span data-i18n="k095">RAG</span><span data-i18n="k096">Docker</span><span data-i18n="k097">Azure</span><span data-i18n="k098">Power BI</span><span data-i18n="k099">Git</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ PARCOURS ============ -->
+<section class="section" id="experience">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k100">Parcours</span><h2 data-i18n="k101">Expériences &amp; <span class="accent-text">projets</span>.</h2></div>
+<div class="timeline">
+<article class="t-item reveal">
+<div class="t-date" data-i18n="k102">Depuis juil. 2026</div>
+<div class="t-body">
+<h3 data-i18n="k103">Data &amp; AI Engineer — Agent IA multicanal</h3>
+<div class="t-org" data-i18n="k104">Projet personnel · Paris, Île-de-France</div>
+<ul>
+<li data-i18n="k105"><b>Architecture &amp; déploiement :</b> 6 services conteneurisés avec Docker Compose, VM Azure, HTTPS, accès par tunnel SSH.</li>
+<li data-i18n="k106"><b>Collecte multicanale :</b> WhatsApp Cloud API et Gmail API par webhooks signés ; 5 workflows n8n.</li>
+<li data-i18n="k107"><b>Pipeline ETL :</b> nettoyage, normalisation, idempotence et déduplication par hash ; traçabilité dans PostgreSQL.</li>
+<li data-i18n="k108"><b>Agent IA &amp; garde-fous :</b> GPT-6 Luna avec secours Qwen3 8B, RAG, réponses WhatsApp en ~9 s, validation humaine, RGPD, AI Act.</li>
+<li data-i18n="k109"><b>Évaluation :</b> 95,1 % de précision (91,8 % pour le modèle local) ; cockpit et tableau de bord Power BI.</li>
+</ul>
+</div>
+</article>
+<article class="t-item reveal">
+<div class="t-date" data-i18n="k110">Depuis sept. 2026</div>
+<div class="t-body">
+<h3 data-i18n="k111">Enseignant de Mathématiques &amp; d'Anglais</h3>
+<div class="t-org" data-i18n="k112">Tamara · École de soutien scolaire</div>
+<ul><li data-i18n="k113"><b>Pédagogie :</b> préparation de collégiens au Brevet, explication des notions, adaptation aux besoins, suivi de la progression.</li></ul>
+</div>
+</article>
+<article class="t-item reveal">
+<div class="t-date" data-i18n="k114">Fév. – sept. 2025</div>
+<div class="t-body">
+<h3 data-i18n="k115">Dev Full Stack &amp; Data — Gestion des contrats et bons de commande</h3>
+<div class="t-org" data-i18n="k116">Projet personnel · Alger, Algérie</div>
+<ul>
+<li data-i18n="k117">Application <b>C# / .NET MVC</b> pour digitaliser la gestion des contrats et automatiser la génération des bons de commande.</li>
+<li data-i18n="k118">Base <b>SQL Server</b> relationnelle (clients, contrats, commandes, historique), intégrité référentielle et traçabilité des actions.</li>
+</ul>
+</div>
+</article>
+<article class="t-item reveal">
+<div class="t-date" data-i18n="k119">Jan. – juil. 2024</div>
+<div class="t-body">
+<h3 data-i18n="k120">Data analyst &amp; Optimisation multicritère — Oil &amp; Gas</h3>
+<div class="t-org" data-i18n="k121">SONATRACH · Stage de fin d'études · Alger, Algérie</div>
+<ul>
+<li data-i18n="k122"><b>Optimisation :</b> algorithmes gloutons et recherche tabou en Python pour sélectionner des projets d'investissement E&amp;P sous contraintes (NP-difficile).</li>
+<li data-i18n="k123"><b>Data preparation :</b> extraction SQL, nettoyage et structuration avec Pandas (CAPEX, OPEX, revenus, risques).</li>
+<li data-i18n="k124"><b>Modélisation :</b> optimisation multiobjectif, compromis risque/rentabilité, front de Pareto.</li>
+<li data-i18n="k125"><b>Aide à la décision :</b> application Python et tableaux de bord Power BI pour comparer les scénarios.</li>
+</ul>
+</div>
+</article>
+<article class="t-item reveal">
+<div class="t-date" data-i18n="k126">Juil. 2022 – juil. 2024</div>
+<div class="t-body">
+<h3 data-i18n="k127">Digital Manager &amp; créateur de contenu — Mangas, animes et pop culture</h3>
+<div class="t-org" data-i18n="k128">Projet cofondé avec ma sœur · 1 million d'abonnés · Paris</div>
+<ul><li data-i18n="k129"><b>Croissance &amp; business dev :</b> suivi quotidien de l'engagement et du CTR, analyse démographique de l'audience, optimisation des formats et horaires, contrats de sponsoring et collaborations.</li></ul>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- ============ COMPETENCES ============ -->
+<section class="section section-alt" id="skills">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k130">Compétences</span><h2 data-i18n="k131">Ma boîte à outils <span class="accent-text">Data &amp; IA</span>.</h2></div>
+<div class="skills-grid">
+<div class="skill-card reveal">
+<h3 data-i18n="k132">Data Engineering &amp; Architecture</h3>
+<div class="tags big"><span data-i18n="k133">Python</span><span data-i18n="k134">PostgreSQL</span><span data-i18n="k135">MySQL</span><span data-i18n="k136">NoSQL</span><span data-i18n="k137">RAG</span><span data-i18n="k138">Java</span><span data-i18n="k139">TypeScript</span><span data-i18n="k140">dbt</span><span data-i18n="k141">n8n</span><span data-i18n="k142">Power BI</span></div>
+</div>
+<div class="skill-card reveal">
+<h3 data-i18n="k143">DevOps &amp; IA</h3>
+<div class="tags big"><span data-i18n="k144">Docker</span><span data-i18n="k145">Kubernetes</span><span data-i18n="k146">Git / GitHub</span><span data-i18n="k147">OpenAI API</span><span data-i18n="k148">Ollama</span><span data-i18n="k149">LLM</span><span data-i18n="k150">PyTorch</span><span data-i18n="k151">Scikit-Learn</span><span data-i18n="k152">NumPy</span><span data-i18n="k153">Pandas</span><span data-i18n="k154">CI/CD</span><span data-i18n="k155">Clean code</span></div>
+</div>
+<div class="skill-card reveal">
+<h3 data-i18n="k156">Veille technologique</h3>
+<p class="skill-p" data-i18n="k157"><b>Python :</b> PySpark, Pydantic.</p>
+<p class="skill-p" data-i18n="k158"><b>IA générative :</b> lecture de <i>Generative AI with LangChain</i> (B. Auffarth &amp; L. Kuligin).</p>
+</div>
+<div class="skill-card reveal">
+<h3 data-i18n="k159">Langues</h3>
+<ul class="langs">
+<li><span data-i18n="k160">Anglais</span><b data-i18n="k161">Bilingue · C2</b></li>
+<li><span data-i18n="k162">Français</span><b data-i18n="k163">Courant</b></li>
+<li><span data-i18n="k164">Arabe</span><b data-i18n="k165">Courant</b></li>
+<li><span data-i18n="k166">Kabyle</span><b data-i18n="k167">Courant</b></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- ============ FORMATION ============ -->
+<section class="section" id="education">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k168">Formation</span><h2 data-i18n="k169">Un socle <span class="accent-text">quantitatif</span> solide.</h2></div>
+<div class="edu-grid">
+<div class="edu-card reveal"><div class="edu-year">2026 – 2028</div><h3 data-i18n="k170">Mastère Intelligence Artificielle &amp; Big Data</h3><div class="t-org" data-i18n="k171">ESGI · Paris</div><p data-i18n="k172">Pipelines Big Data industrialisés, architectures distribuées, Cloud Data Warehousing &amp; Lakehouse (Snowflake, Databricks), MLOps avancé (MLflow), streaming temps réel, CI/CD pour la data, gouvernance &amp; sécurité.</p></div>
+<div class="edu-card reveal"><div class="edu-year">2025 – 2026</div><h3 data-i18n="k173">Master Algèbre appliquée &amp; cryptologie</h3><div class="t-org" data-i18n="k174">Université Paris-Saclay · Paris</div><p data-i18n="k175">Sécurité des données, intégrité et résistance aux attaques, algèbre et cryptographie avancées, hachage ; Python, C, C++, Rust.</p></div>
+<div class="edu-card reveal"><div class="edu-year">2022 – 2024</div><h3 data-i18n="k176">Master 2 Mathématiques &amp; informatique</h3><div class="t-org" data-i18n="k177">Université USTHB · Alger</div><p data-i18n="k178">Bases de données, API REST, ETL, BI, datamarts, Data Science &amp; Machine Learning, NP-difficulté ; Python, C#, JavaScript, TypeScript, R. Mention très bien.</p></div>
+</div>
+</div>
+</section>
+<!-- ============ PROJETS ============ -->
+<section class="section section-alt" id="projects">
+<div class="container">
+<div class="section-head reveal"><span class="eyebrow" data-i18n="k179">Autres projets</span><h2 data-i18n="k180">Académiques &amp; <span class="accent-text">personnels</span>.</h2></div>
+<div class="proj-grid">
+<article class="proj reveal"><span class="proj-k" data-i18n="k181">Personnel</span><h3 data-i18n="k182">Digitalisation des contrats</h3><p data-i18n="k183">Application C# / .NET MVC et base SQL Server pour automatiser les bons de commande.</p><div class="tags"><span data-i18n="k184">C#</span><span data-i18n="k185">.NET MVC</span><span data-i18n="k186">SQL Server</span></div></article>
+<article class="proj reveal"><span class="proj-k" data-i18n="k187">Académique</span><h3 data-i18n="k188">Optimisation industrielle et logistique</h3><p data-i18n="k189">Planification PDP, JIT, MRP et OPT pour optimiser l'efficacité de la production.</p><div class="tags"><span data-i18n="k190">Recherche opérationnelle</span><span data-i18n="k191">Modélisation</span></div></article>
+<article class="proj reveal"><span class="proj-k" data-i18n="k192">Cryptographie</span><h3 data-i18n="k193">Analyse de vulnérabilité (DFA)</h3><p data-i18n="k194">Extraction de clé cryptographique par attaque DFA et contre-mesures logicielles garantissant l'intégrité.</p><div class="tags"><span data-i18n="k195">Cryptologie</span><span data-i18n="k196">Sécurité</span></div></article>
+<article class="proj reveal"><span class="proj-k" data-i18n="k197">Formation</span><h3 data-i18n="k198">Automatisation de processus</h3><p data-i18n="k199">Workflows n8n et intégration d'API pour connecter des applications métier.</p><div class="tags"><span data-i18n="k200">n8n</span><span data-i18n="k201">API REST</span></div></article>
+<article class="proj reveal"><span class="proj-k" data-i18n="k202">Web</span><h3 data-i18n="k203">Sites e-commerce</h3><p data-i18n="k204">Interface, catalogue produits et configuration du tunnel de paiement.</p><div class="tags"><span data-i18n="k205">HTML</span><span data-i18n="k206">CSS</span><span data-i18n="k207">JavaScript</span></div></article>
+<article class="proj reveal"><span class="proj-k" data-i18n="k208">Associatif</span><h3 data-i18n="k209">Club RO · USTHB</h3><p data-i18n="k210">Engagement associatif : club de recherche opérationnelle, collectes de dons et activités étudiantes.</p><div class="tags"><span data-i18n="k211">Leadership</span><span data-i18n="k212">Communauté</span></div></article>
+</div>
+</div>
+</section>
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+<div class="container">
+<div class="contact-box reveal">
+<span class="eyebrow" data-i18n="k213">Contact</span>
+<h2 data-i18n="k214">Construisons votre prochain <span class="accent-text">agent IA</span>.</h2>
+<p data-i18n="k215">Je recherche une alternance <b>Chef de Projet AI &amp; Data</b> au rythme <b>3 semaines entreprise / 1 semaine école</b>. Parlons-en.</p>
+<div class="contact-actions">
+<a class="btn btn-primary" data-i18n="k216" href="mailto:boudraakoceila9@gmail.com">boudraakoceila9@gmail.com</a>
+<a class="btn btn-outline" href="tel:+33759035200">+33 7 59 03 52 00</a>
+<a class="btn btn-outline" data-i18n="k217" href="https://www.linkedin.com/in/koceila-boudraa-077a92332/" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer"><div class="container">© <span id="year">2026</span><span data-i18n="k218">Koceila Boudraa · Paris, Île-de-France</span></div></footer>
+<button aria-label="Retour en haut" class="back-to-top" id="backToTop">↑</button>
+<script src="js/i18n.js"></script>
   <script src="js/script.js"></script>
 </body>
 </html>
