@@ -13,7 +13,9 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
-<link href="css/style.css" rel="stylesheet"/>
+<link href="css/style.css?v=20261201" rel="stylesheet"/>
+<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" rel="stylesheet"/>
+<link href="css/pareto.css?v=20261201" rel="stylesheet"/>
 </head>
 <body>
 <canvas aria-hidden="true" id="bgCanvas"></canvas>
@@ -25,6 +27,7 @@
 <nav class="nav-links" id="navLinks">
 <a data-i18n="k002" href="#about">Profil</a>
 <a data-i18n="k003" href="#flagship">Projet phare</a>
+<a data-i18n="k902" href="#pareto">Optimisation</a>
 <a data-i18n="k004" href="#experience">Parcours</a>
 <a data-i18n="k005" href="#skills">Compétences</a>
 <a data-i18n="k006" href="#education">Formation</a>
@@ -169,6 +172,41 @@
 </div>
 </div>
 </section>
+<!-- ============ AIDE À LA DÉCISION : FRONT DE PARETO ============ -->
+<section class="section" id="pareto">
+<div class="container">
+<div class="px-head section-head reveal">
+<span class="eyebrow" data-t="eyebrow"></span>
+<h2 data-t="title"></h2>
+<p class="px-sub" data-t="sub"></p>
+<span class="px-badge"><i></i><span data-t="badge"></span></span>
+</div>
+<ol class="px-method reveal" id="px-method"></ol>
+<div class="px-grid">
+<aside class="px-card px-ctrl reveal">
+<h3 data-t="params"></h3>
+<label class="sl hl"><span><b data-t="iLab"></b><em id="px-vI"></em></span><input type="range" id="px-I" min="6000" max="16000" step="250" value="10000"><small data-t="iHint"></small></label>
+<label class="sl"><span><b data-t="kLab"></b><em id="px-vK"></em></span><input type="range" id="px-K" min="5" max="12" step="1" value="8"></label>
+<label class="sl"><span><b data-t="dLab"></b><em id="px-vD"></em></span><input type="range" id="px-D" min="0.2" max="0.5" step="0.01" value="0.32"></label>
+<label class="sl"><span><b data-t="pLab"></b><em id="px-vP"></em></span><input type="range" id="px-P" min="2900" max="4000" step="25" value="3000"></label>
+<label class="sl"><span><b data-t="prodLab"></b><em id="px-vProd"></em></span><input type="range" id="px-Prod" min="0" max="80" step="5" value="50"></label>
+<div class="sep"></div>
+<label class="sl hl2"><span><b data-t="rLab"></b><em id="px-vR"></em></span><input type="range" id="px-R" min="0" max="150" step="0.5" value="40"><small data-t="rHint"></small></label>
+<button class="btn btn-outline px-reset" id="px-reset" type="button"></button>
+</aside>
+<div class="px-card px-chart reveal">
+<div class="chart-top"><div class="chart-title" data-t="chartTitle"></div><div class="status" id="px-status"></div></div>
+<div class="chart-box"><svg id="px-chart" role="img" viewBox="0 0 720 440"></svg><div class="tip" hidden="" id="px-tip"></div></div>
+<div class="legend" id="px-legend"></div>
+<div class="px-stats" id="px-stats"></div>
+</div>
+<aside class="px-card px-detail reveal" id="px-detail"></aside>
+</div>
+<div class="px-card px-limits reveal" id="px-limits"></div>
+<details class="px-card px-model reveal"><summary data-t="modelTitle"></summary><div class="model-body" id="px-model"></div></details>
+</div>
+</section>
+
 <!-- ============ PARCOURS ============ -->
 <section class="section" id="experience">
 <div class="container">
@@ -218,6 +256,7 @@
 <li data-i18n="k124"><b>Modélisation :</b> optimisation multiobjectif, compromis risque/rentabilité, front de Pareto.</li>
 <li data-i18n="k125"><b>Aide à la décision :</b> application Python et tableaux de bord Power BI pour comparer les scénarios.</li>
 </ul>
+<a class="t-link" href="#pareto"><span data-i18n="k903">→ Explorer le front de Pareto en interactif</span></a>
 </div>
 </article>
 <article class="t-item reveal">
@@ -304,7 +343,9 @@
 </main>
 <footer class="footer"><div class="container">© <span id="year">2026</span><span data-i18n="k218">Koceila Boudraa · Paris, Île-de-France</span></div></footer>
 <button aria-label="Retour en haut" class="back-to-top" id="backToTop">↑</button>
-<script src="js/i18n.js"></script>
-  <script src="js/script.js"></script>
+<script src="js/i18n.js?v=20261201"></script>
+  <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js"></script>
+  <script src="js/pareto.js?v=20261201"></script>
+  <script src="js/script.js?v=20261201"></script>
 </body>
 </html>

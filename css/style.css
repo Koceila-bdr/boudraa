@@ -249,3 +249,11 @@ main, .footer { position: relative; z-index: 1; }
 .lang-switch button.active { background: var(--grad); color: #04101f; }
 .lang-switch button { display: inline-flex; align-items: center; gap: 7px; }
 .lang-switch .flag { width: 20px; height: 14px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(255,255,255,.25); flex: none; }
+
+/* ---------- Menu : 8 liens → hamburger dès 1080 px ---------- */
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1080px) {
+  .nav-toggle { display: flex; }
+  .nav-links { position: fixed; top: 64px; left: 4%; right: 4%; flex-direction: column; padding: 16px; background: rgba(10,13,26,.97); border: 1px solid var(--border); border-radius: 18px; opacity: 0; pointer-events: none; transform: translateY(-10px); transition: .25s; }
+  .navbar.mobile-open .nav-links { opacity: 1; pointer-events: auto; transform: none; }
+}

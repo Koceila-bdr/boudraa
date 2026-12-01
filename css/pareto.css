@@ -1,0 +1,119 @@
+/* ============================================================
+   Section « Explorateur du front de Pareto » (portefeuille E&P)
+   Styles isolés sous #pareto pour ne pas toucher au reste du site.
+   ============================================================ */
+#pareto { --gold: #F2C94C; --red: #FF6B6B; --green: #22E39B; --teal2: #19D3BE; }
+#pareto .px-head { max-width: 860px; margin-bottom: 10px; }
+#pareto .px-head h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
+#pareto .px-sub { color: var(--muted); font-size: 1.05rem; margin-top: 18px; }
+#pareto .px-badge { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 7px 14px; border-radius: 999px; font: 500 .76rem var(--font-mono); color: var(--gold); background: rgba(242,201,76,.08); border: 1px solid rgba(242,201,76,.3); }
+#pareto .px-badge i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); flex: none; }
+
+#pareto .px-method { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 30px 0 24px; counter-reset: m; }
+#pareto .px-method li { padding: 16px 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); }
+#pareto .px-method li b { display: block; font-size: .95rem; margin-bottom: 4px; }
+#pareto .px-method li span { font-size: .8rem; color: var(--muted); }
+#pareto .px-method li::before { counter-increment: m; content: "0" counter(m); font: 500 .72rem var(--font-mono); color: var(--teal2); display: block; margin-bottom: 6px; }
+
+#pareto .px-grid { display: grid; grid-template-columns: 270px minmax(0, 1fr) 290px; gap: 18px; align-items: start; }
+#pareto .px-card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 22px; backdrop-filter: blur(10px); }
+#pareto .px-card h3 { font-size: 1.05rem; margin-bottom: 16px; }
+
+#pareto .sl { display: block; margin-bottom: 16px; }
+#pareto .sl > span { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: .84rem; margin-bottom: 6px; }
+#pareto .sl b { font-weight: 600; }
+#pareto .sl em { font: normal 500 .8rem var(--font-mono); color: var(--teal2); white-space: nowrap; }
+#pareto .sl small { display: block; font-size: .72rem; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+#pareto .sl.hl { padding: 12px; border-radius: 14px; background: rgba(25,211,190,.07); border: 1px solid rgba(25,211,190,.25); }
+#pareto .sl.hl2 { padding: 12px; border-radius: 14px; background: rgba(242,201,76,.06); border: 1px solid rgba(242,201,76,.25); }
+#pareto .sl.hl2 em { color: var(--gold); }
+#pareto input[type=range] { width: 100%; accent-color: #19D3BE; cursor: pointer; }
+#pareto .sep { height: 1px; background: var(--border); margin: 16px 0; }
+#pareto .px-reset { width: 100%; justify-content: center; margin-top: 6px; padding: 11px 16px; font-size: .85rem; }
+
+#pareto .chart-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+#pareto .chart-title { font: 600 .95rem var(--font-display); }
+#pareto .status { font: 500 .74rem var(--font-mono); color: var(--muted); }
+#pareto .live { display: inline-flex; align-items: center; gap: 7px; color: var(--green); }
+#pareto .live i { width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: pxPulse 1.8s infinite; }
+@keyframes pxPulse { 0% { box-shadow: 0 0 0 0 rgba(34,227,155,.6); } 70% { box-shadow: 0 0 0 8px rgba(34,227,155,0); } 100% { box-shadow: 0 0 0 0 rgba(34,227,155,0); } }
+#pareto .chart-box { position: relative; }
+#px-chart { width: 100%; height: auto; display: block; }
+#px-chart .grid line { stroke: rgba(255,255,255,.07); }
+#px-chart .ax text { fill: #8793b5; font: 11px var(--font-mono); }
+#px-chart .ax-title { fill: #9AA5BF; font: 12px var(--font-body); }
+#px-chart .pmin line { stroke: rgba(255,107,107,.55); stroke-dasharray: 5 5; }
+#px-chart .pmin text { fill: rgba(255,107,107,.85); font: 11px var(--font-mono); }
+#px-chart .cloud { fill: rgba(154,165,191,.20); }
+#px-chart .front-area { fill: url(#areaGrad); }
+#px-chart .front-line { fill: none; stroke: url(#lineGrad); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; filter: url(#glow); }
+#px-chart .front-line.draw { stroke-dasharray: 1800; stroke-dashoffset: 1800; animation: pxDraw 1.4s cubic-bezier(.3,.7,.2,1) forwards; }
+@keyframes pxDraw { to { stroke-dashoffset: 0; } }
+#px-chart .front-pt { fill: #0b0e1b; stroke: #19D3BE; stroke-width: 1.6; cursor: pointer; }
+#px-chart .front-pt:hover { fill: #19D3BE; }
+#px-chart .over { fill: rgba(255,107,107,.05); }
+#px-chart .thr line { stroke: rgba(242,201,76,.75); stroke-dasharray: 6 5; stroke-width: 1.4; }
+#px-chart .thr text { fill: #F2C94C; font: 11px var(--font-mono); }
+#px-chart .sel-halo { fill: rgba(242,201,76,.18); }
+#px-chart .sel { fill: #F2C94C; stroke: #070912; stroke-width: 2; }
+#px-chart .callout rect { fill: rgba(12,16,32,.94); stroke: rgba(242,201,76,.5); }
+#px-chart .callout text { fill: #EEF2FF; font: 11px var(--font-mono); }
+#px-chart .callout .k { fill: #F2C94C; }
+#pareto .tip { position: absolute; pointer-events: none; transform: translate(-50%, calc(-100% - 12px)); background: rgba(12,16,32,.95); border: 1px solid var(--border); border-radius: 10px; padding: 8px 11px; font: 500 .74rem var(--font-mono); white-space: nowrap; box-shadow: 0 10px 24px rgba(0,0,0,.4); }
+#pareto .legend { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 10px; font-size: .78rem; color: var(--muted); }
+#pareto .legend span { display: inline-flex; align-items: center; gap: 7px; }
+#pareto .legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+#pareto .px-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+#pareto .px-stats div { padding: 12px 14px; border-radius: 14px; background: rgba(0,0,0,.22); border: 1px solid var(--border); }
+#pareto .px-stats b { display: block; font: 600 1.15rem var(--font-display); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#pareto .px-stats span { font-size: .7rem; color: var(--muted); }
+
+#pareto .px-detail h3 { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#pareto .px-detail h3 small { font: 500 .7rem var(--font-mono); color: var(--gold); }
+#pareto .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+#pareto .kpi { padding: 12px; border-radius: 14px; background: rgba(0,0,0,.22); border: 1px solid var(--border); }
+#pareto .kpi b { display: block; font: 600 1.15rem var(--font-display); }
+#pareto .kpi span { font-size: .7rem; color: var(--muted); }
+#pareto .sub-t { font: 500 .7rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; }
+#pareto .alloc div { display: grid; grid-template-columns: 74px 1fr 46px; gap: 8px; align-items: center; font-size: .76rem; margin-bottom: 6px; }
+#pareto .alloc i { display: block; height: 8px; border-radius: 99px; background: var(--grad); }
+#pareto .alloc em { font-style: normal; color: var(--muted); text-align: right; font-family: var(--font-mono); }
+#pareto .alloc span { font-family: var(--font-mono); }
+#pareto .checks li { list-style: none; position: relative; padding: 3px 0 3px 22px; font-size: .78rem; color: var(--muted); }
+#pareto .checks li::before { position: absolute; left: 0; font-weight: 700; }
+#pareto .checks li.ok::before { content: "✓"; color: var(--green); }
+#pareto .checks li.ko::before { content: "✗"; color: var(--red); }
+#pareto .prod svg { width: 100%; height: auto; display: block; }
+#pareto .prod text { fill: #8793b5; font: 9px var(--font-mono); }
+#pareto .empty { color: var(--muted); font-size: .88rem; padding: 20px 0; }
+
+/* Limites et pistes d'amélioration */
+#pareto .px-limits { margin-top: 18px; border-left: 3px solid var(--gold); }
+#pareto .px-limits h3 { display: flex; align-items: center; gap: 10px; }
+#pareto .px-limits h3::before { content: "!"; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font: 700 .8rem var(--font-mono); color: #04101f; background: var(--gold); }
+#pareto .px-limits p { color: var(--muted); font-size: .9rem; margin-bottom: 12px; }
+#pareto .px-limits ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 26px; }
+#pareto .px-limits li { list-style: none; position: relative; padding-left: 18px; font-size: .86rem; color: var(--muted); }
+#pareto .px-limits li::before { content: "→"; position: absolute; left: 0; color: var(--gold); }
+#pareto .px-limits li b { color: var(--ink); }
+
+/* Modèle mathématique (KaTeX) */
+#pareto .px-model { margin-top: 18px; }
+#pareto .px-model summary { cursor: pointer; font: 600 1rem var(--font-display); list-style: none; display: flex; align-items: center; gap: 10px; }
+#pareto .px-model summary::-webkit-details-marker { display: none; }
+#pareto .px-model summary::before { content: "＋"; color: var(--teal2); }
+#pareto .px-model[open] summary::before { content: "－"; }
+#pareto .model-body { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 18px; margin-top: 18px; }
+#pareto .model-body .f { padding: 22px 18px; border-radius: 14px; background: rgba(0,0,0,.25); border: 1px solid var(--border); color: #EEF2FF; overflow-x: auto; }
+#pareto .model-body .f .katex-display { margin: 0; }
+#pareto .model-body .f .katex { font-size: 1.08em; }
+#pareto .model-body p { font-size: .86rem; color: var(--muted); margin-bottom: 8px; }
+#pareto .model-body .cap { margin: 14px 0 8px; color: var(--ink); }
+#pareto .katex { color: inherit; }
+
+/* Lien depuis l'expérience SONATRACH */
+.t-link { display: inline-flex; margin-top: 10px; font: 500 .82rem var(--font-mono); color: var(--teal); border-bottom: 1px dashed rgba(25,211,190,.5); }
+.t-link:hover { color: var(--ink); }
+
+@media (max-width: 1180px) { #pareto .px-grid { grid-template-columns: 1fr 1fr; } #pareto .px-chart { grid-column: 1 / -1; order: -1; } #pareto .model-body { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { #pareto .px-grid, #pareto .px-limits ul { grid-template-columns: 1fr; } #pareto .px-method, #pareto .px-stats { grid-template-columns: 1fr 1fr; } }

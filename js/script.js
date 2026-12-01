@@ -90,6 +90,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     if (persist) { try { localStorage.setItem('lang', lang); } catch (e) {} }
     startTyping();
+    // Prévient les autres modules (ex. js/pareto.js) du changement de langue
+    window.__lang = lang;
+    document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
   };
   document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 
